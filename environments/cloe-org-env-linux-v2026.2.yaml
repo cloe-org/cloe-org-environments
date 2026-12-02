@@ -23,6 +23,7 @@ dependencies:
   - setuptools
   - wheel
   - gsl
+  - boost
   - libgfortran5
   - scipy=1.17.1
   - gcc=15.2.0
